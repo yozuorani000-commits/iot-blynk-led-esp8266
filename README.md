@@ -39,8 +39,6 @@ Pengujian dilakukan melalui dashboard Blynk IoT. Hasil pengujian menunjukkan bah
 
 ## Dokumentasi
 
-## Dokumentasi
-
 Dokumentasi lengkap berupa foto dan video hasil pengujian dapat dilihat melalui Google Drive berikut:
 
 [Klik di sini untuk melihat dokumentasi Google Drive](https://drive.google.com/drive/folders/1DYMbMXcplR0vhIWBFIx6PjrdAsZCmo5a)
