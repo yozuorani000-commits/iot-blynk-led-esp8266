@@ -8,13 +8,9 @@ Mempelajari penerapan Internet of Things dengan menghubungkan ESP8266 ke platfor
 
 ## Alat dan Bahan
 1. ESP8266 NodeMCU
-2. LED
-3. Resistor
-4. Breadboard
-5. Kabel jumper
-6. Kabel USB
-7. Laptop/PC
-8. Koneksi WiFi/Hospot
+2. Laptop/PC
+3. Koneksi WiFi/Hospot
+4. Kabel USB
 
 ## Software yang Digunakan
 1. Arduino IDE
