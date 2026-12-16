@@ -38,5 +38,9 @@ Pengujian dilakukan melalui dashboard Blynk IoT. Hasil pengujian menunjukkan bah
 - `README.md` : Dokumentasi project.
 
 ## Dokumentasi
-Berikut Link Google Drive:
-https://drive.google.com/drive/folders/1DYMbMXcplR0vhIWBFIx6PjrdAsZCmo5a
+
+## Dokumentasi
+
+Dokumentasi lengkap berupa foto dan video hasil pengujian dapat dilihat melalui Google Drive berikut:
+
+[Klik di sini untuk melihat dokumentasi Google Drive](https://drive.google.com/drive/folders/1DYMbMXcplR0vhIWBFIx6PjrdAsZCmo5a)
